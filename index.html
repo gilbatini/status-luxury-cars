@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Status Luxury Cars — Drive the Statement</title>
+  <meta name="description" content="A members' fleet of hybrid grand tourers, hand-finished interiors, and chauffeured weekends. Delivered to your address in Kampala, Entebbe, and Jinja." />
+
+  <!-- Open Graph / social -->
+  <meta property="og:title" content="Status Luxury Cars" />
+  <meta property="og:description" content="Drive the statement, not the car." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon (inline) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231a1814'/><text x='50' y='66' font-family='Georgia,serif' font-size='56' fill='%23f3e9c8' text-anchor='middle'>S</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet" />
+
+  <!-- Styles (order matters: tokens → base → components → layout → responsive) -->
+  <link rel="stylesheet" href="./src/css/tokens.css" />
+  <link rel="stylesheet" href="./src/css/base.css" />
+  <link rel="stylesheet" href="./src/css/components.css" />
+  <link rel="stylesheet" href="./src/css/layout.css" />
+  <link rel="stylesheet" href="./src/css/responsive.css" />
+</head>
+
+<body>
+<div class="shell">
+
+  <!-- ============== NAV ============== -->
+  <nav class="nav reveal">
+    <div class="brand">
+      <div class="brand-mark">S</div>
+      <div class="brand-text">
+        <span class="name">Status</span>
+        <span class="sub">Luxury Cars</span>
+      </div>
+    </div>
+    <div class="nav-center">
+      <a href="#fleet" class="active">Fleet</a>
+      <a href="#experience">Experiences</a>
+      <a href="#booking">Concierge</a>
+      <a href="#">Membership</a>
+      <a href="#">Journal</a>
+    </div>
+    <div class="nav-right">
+      <button class="icon-btn" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+      </button>
+      <button class="icon-btn" aria-label="Saved">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
+      </button>
+      <button class="pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>
+        Sign in
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============== HERO ============== -->
+  <section class="hero reveal d1">
+    <div class="hero-card">
+
+      <div class="rail left">
+        <button class="icon-btn" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.7" /><circle cx="12" cy="12" r="1.7" /><circle cx="19" cy="12" r="1.7" /></svg>
+        </button>
+        <button class="icon-btn rail-back" aria-label="Back">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M19 12H5M12 19l-7-7 7-7" /></svg>
+        </button>
+      </div>
+
+      <div class="rail right">
+        <button class="pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M17 3l4 4-4 4M21 7H8M7 21l-4-4 4-4M3 17h13" /></svg>
+          Compare
+        </button>
+        <button class="pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="7" rx="1" /><rect x="14" y="3" width="7" height="7" rx="1" /><rect x="3" y="14" width="7" height="7" rx="1" /><rect x="14" y="14" width="7" height="7" rx="1" /></svg>
+          Configuration
+        </button>
+      </div>
+
+      <div class="hero-head">
+        <div class="hero-eyebrow reveal d2">Featured · Booking open · Kampala fleet</div>
+        <h1 class="hero-title reveal d3">Drive the<br /><em>statement</em>, not the car.</h1>
+        <p class="hero-sub reveal d4">A members' fleet of hybrid grand tourers, hand-finished interiors, and chauffeured Sundays. Reserved by the day, the weekend, or the season — delivered to your address.</p>
+        <div class="hero-actions reveal d5">
+          <button class="btn-primary">
+            Reserve a car
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7" /></svg>
+          </button>
+          <button class="pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10" /><path d="m10 8 6 4-6 4z" fill="currentColor" /></svg>
+            See the fleet film
+          </button>
+        </div>
+      </div>
+
+      <!-- Hero featured car image (Higgsfield AI generated) -->
+      <div class="hero-stage reveal d5">
+        <img src="https://d8j0ntlcm91z4.cloudfront.net/user_3A4ijn2FZlbfNVr9ysbk2spXrNi/hf_20260519_144532_a70cbe29-53d4-4d3d-afaa-c700a4993acd.png" alt="Status featured grand tourer in silver" loading="eager" />
+      </div>
+
+      <!-- Floating info card -->
+      <div class="info-card reveal d5">
+        <div class="info-card-head">
+          <div>
+            <h3>GT-43 AMG · 2026</h3>
+            <div class="meta">A-Class · Reserve Edition</div>
+            <div class="stars" aria-label="3 of 5 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2 15 9l7 .8-5.3 4.7L18 22l-6-3.6L6 22l1.3-7.5L2 9.8 9 9z" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2 15 9l7 .8-5.3 4.7L18 22l-6-3.6L6 22l1.3-7.5L2 9.8 9 9z" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2 15 9l7 .8-5.3 4.7L18 22l-6-3.6L6 22l1.3-7.5L2 9.8 9 9z" /></svg>
+              <svg viewBox="0 0 24 24" class="empty"><path d="M12 2 15 9l7 .8-5.3 4.7L18 22l-6-3.6L6 22l1.3-7.5L2 9.8 9 9z" /></svg>
+              <svg viewBox="0 0 24 24" class="empty"><path d="M12 2 15 9l7 .8-5.3 4.7L18 22l-6-3.6L6 22l1.3-7.5L2 9.8 9 9z" /></svg>
+            </div>
+          </div>
+          <button class="close-x" aria-label="Close">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="m9 9 6 6M15 9l-6 6" /></svg>
+          </button>
+        </div>
+        <div class="info-grid">
+          <div class="info-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 7h12l4 5v5h-2a2 2 0 1 1-4 0H9a2 2 0 1 1-4 0H3z" /><circle cx="7" cy="17" r="1.5" /><circle cx="15" cy="17" r="1.5" /></svg>
+            <div><div class="label">$1,250</div><div class="desc">PER DAY</div></div>
+          </div>
+          <div class="info-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 13l3-3 4 4 4-6 3 5v3H5z" /><path d="M5 13v3h14" /></svg>
+            <div><div class="label">Sedan</div><div class="desc">CHASSIS</div></div>
+          </div>
+          <div class="info-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9" /><path d="m8 12 3 3 5-6" /></svg>
+            <div><div class="label">Mercedes</div><div class="desc">MANUFACTURE</div></div>
+          </div>
+          <div class="info-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 21V8h6v13M5 8V5h14v3M11 13l1-2 1 2" /></svg>
+            <div><div class="label">Hybrid</div><div class="desc">DRIVETRAIN</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FLEET ============== -->
+  <section id="fleet">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-eyebrow">The Fleet</div>
+        <h2 class="section-title">The lineup, <em>curated</em>.</h2>
+      </div>
+      <p>Every car detailed before delivery, fuelled, and brought to you with a single point of contact. Filter by what the evening demands.</p>
+    </div>
+
+    <!-- Filter chips (rendered by app.js) -->
+    <div class="filters reveal d1" data-filters></div>
+
+    <!-- Fleet grid (rendered by app.js from /src/data/cars.json) -->
+    <div class="fleet" data-fleet></div>
+  </section>
+
+  <!-- ============== EXPERIENCE / STATS ============== -->
+  <section id="experience">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-eyebrow">By the numbers</div>
+        <h2 class="section-title">A quieter <em>kind</em> of service.</h2>
+      </div>
+      <p>No counter queues, no signature anxiety. Members tell us what they want and we make the rest disappear.</p>
+    </div>
+
+    <div class="experience">
+      <div class="stats-card reveal d1">
+        <h3>Six years, three thousand journeys, one promise — the car arrives, on time, immaculate.</h3>
+        <div class="stats-grid">
+          <div class="stat"><div class="num">98<span>%</span></div><div class="lbl">Member retention</div></div>
+          <div class="stat"><div class="num">24<span>h</span></div><div class="lbl">Concierge response</div></div>
+          <div class="stat"><div class="num">3.2<span>k</span></div><div class="lbl">Deliveries to date</div></div>
+        </div>
+      </div>
+      <div class="perks">
+        <div class="perk reveal d2">
+          <div class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 12h4l2-7 4 14 2-7h6" /></svg></div>
+          <h4>Door delivery</h4>
+          <p>Anywhere in Kampala, Entebbe, or Jinja — handover at your address, your hotel, or the runway.</p>
+        </div>
+        <div class="perk dark reveal d3">
+          <div class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" /></svg></div>
+          <h4>Members' weekends</h4>
+          <p>Quarterly drives along Lake Victoria with a closed group of members and a private mechanic.</p>
+        </div>
+        <div class="perk dark reveal d3">
+          <div class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></div>
+          <h4>Same-day swap</h4>
+          <p>Changed your mind? Swap to any car in the fleet within 24 hours of delivery, no questions.</p>
+        </div>
+        <div class="perk reveal d4">
+          <div class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 7L9 18l-5-5" /></svg></div>
+          <h4>Pre-flighted</h4>
+          <p>Every car receives a 47-point inspection between rentals. Detailed, fuelled, scented, photographed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== BOOKING ============== -->
+  <section id="booking">
+    <div class="booking reveal">
+      <div class="booking-left">
+        <div class="section-eyebrow">Reserve</div>
+        <h2>Tell us the <em>occasion</em>.</h2>
+        <p>Wedding, weekend, board pickup, weeklong ride — we'll match the car to the moment and confirm in under an hour.</p>
+        <div class="concierge-list">
+          <div class="concierge-row"><span class="dot"></span> Direct line to a named concierge</div>
+          <div class="concierge-row"><span class="dot"></span> Fuel, insurance, and tolls included</div>
+          <div class="concierge-row"><span class="dot"></span> Chauffeur option on every car</div>
+          <div class="concierge-row"><span class="dot"></span> Cancel up to 48 hours before, fee-free</div>
+        </div>
+      </div>
+      <div class="booking-form">
+        <div class="form-row">
+          <div class="field"><label>Pick-up</label><input type="text" value="Kampala — Kololo Address" /></div>
+          <div class="field"><label>Return to</label><input type="text" value="Same address" /></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label>From</label><input type="text" value="Fri · 22 May" /></div>
+          <div class="field"><label>Until</label><input type="text" value="Sun · 24 May" /></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label>Car</label><input type="text" value="GT-43 AMG · 2026" /></div>
+          <div class="field"><label>Add-on</label><input type="text" value="Chauffeur (Sat night)" /></div>
+        </div>
+        <div class="form-total">
+          <div class="label-stack">
+            <div class="l">Estimate · 2 nights</div>
+            <div class="v">$2,500<span>fuel & insurance incl.</span></div>
+          </div>
+          <button class="btn-reserve">
+            Reserve
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4z" /></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== TESTIMONIAL ============== -->
+  <section>
+    <div class="quote-block reveal">
+      <div class="quote-mark">"</div>
+      <p class="quote-text">Status delivered a Phantom to a runway in Entebbe at <em>4 a.m.</em> the morning my mother flew in. The car was warm, the driver waiting, and they remembered her name — which, frankly, is the entire job.</p>
+      <div class="quote-author">
+        <div class="avatar"></div>
+        <div>
+          <div class="name">Rachel Balungi</div>
+          <div class="meta">Member since 2023 · Kampala</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="reveal">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">Status <em>Luxury Cars</em></div>
+        <p class="footer-brand-sub">A private fleet for short rentals, weekend escapes, and the kind of arrivals that need no introduction. Kampala · Entebbe · Jinja.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Fleet</h5>
+        <a href="#fleet">Grand Tourers</a>
+        <a href="#fleet">SUVs</a>
+        <a href="#fleet">Convertibles</a>
+        <a href="#fleet">Chauffeured</a>
+        <a href="#fleet">Electric</a>
+      </div>
+      <div class="footer-col">
+        <h5>Membership</h5>
+        <a href="#">How it works</a>
+        <a href="#booking">Concierge</a>
+        <a href="#experience">Members' weekends</a>
+        <a href="#">Referral</a>
+      </div>
+      <div class="footer-col">
+        <h5>Reach us</h5>
+        <a href="tel:+256758000000">+256 758 000 000</a>
+        <a href="mailto:hello@statuslux.co.ug">hello@statuslux.co.ug</a>
+        <a href="#">Kololo · Kampala</a>
+        <a href="#">Press</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Status Luxury Cars · Operated under Algorivia Hospitality</div>
+      <div class="links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Insurance</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- App entry -->
+<script type="module" src="./src/js/app.js"></script>
+</body>
+</html>

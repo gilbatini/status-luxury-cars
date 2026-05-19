@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(**)",
+      "Edit(src/**)",
+      "Edit(*.html)",
+      "Edit(*.json)",
+      "Edit(*.md)",
+      "Edit(.gitignore)",
+      "Edit(.editorconfig)",
+      "Bash(git *)",
+      "Bash(python3 -m http.server*)",
+      "Bash(npx serve*)"
+    ],
+    "deny": [
+      "Read(.env*)",
+      "Bash(curl * | sh*)",
+      "Bash(curl *|sh*)"
+    ]
+  }
+}

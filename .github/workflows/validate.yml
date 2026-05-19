@@ -1,0 +1,32 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate JSON files
+        run: python3 -c "import json, sys; [json.load(open(f)) for f in sys.argv[1:]]" src/data/cars.json vercel.json
+
+      - name: Check index.html structure
+        run: |
+          grep -q '<!DOCTYPE html>' index.html && echo "DOCTYPE ok"
+          grep -q '<html'           index.html && echo "<html> ok"
+          grep -q '</html>'         index.html && echo "</html> ok"
+
+      - name: Verify CSS files exist
+        run: |
+          for f in src/css/tokens.css src/css/base.css src/css/components.css src/css/layout.css src/css/responsive.css; do
+            [ -f "$f" ] && echo "$f ok" || { echo "$f MISSING"; exit 1; }
+          done
+
+      - name: Verify cars.json exists
+        run: |
+          [ -f "src/data/cars.json" ] && echo "cars.json ok" || { echo "cars.json MISSING"; exit 1; }

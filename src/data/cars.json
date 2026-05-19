@@ -1,0 +1,89 @@
+{
+  "fleet": [
+    {
+      "id": "gt43-amg",
+      "name": "GT-43 AMG",
+      "sub": "A-Class · Reserve Edition",
+      "year": 2026,
+      "tag": "Featured",
+      "tagStyle": "hot",
+      "category": "Grand Tourer",
+      "specs": ["4-door", "585 hp", "3.1s 0–100", "Hybrid"],
+      "price": 1250,
+      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_3A4ijn2FZlbfNVr9ysbk2spXrNi/hf_20260519_144532_a70cbe29-53d4-4d3d-afaa-c700a4993acd.png",
+      "alt": "GT-43 AMG in silver, side profile"
+    },
+    {
+      "id": "velvet-911",
+      "name": "Velvet Black 911",
+      "sub": "Carrera GTS · 2026",
+      "year": 2026,
+      "tag": "New",
+      "tagStyle": "",
+      "category": "Performance",
+      "specs": ["2-door", "473 hp", "3.2s 0–100", "Petrol"],
+      "price": 1480,
+      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_3A4ijn2FZlbfNVr9ysbk2spXrNi/hf_20260519_144541_2b51fc31-4dea-401f-93b8-3cbbdc685b0a.png",
+      "alt": "Porsche 911 Carrera GTS in velvet black, side profile"
+    },
+    {
+      "id": "eqs-stratos",
+      "name": "EQS Stratos",
+      "sub": "Electric Saloon · 2026",
+      "year": 2026,
+      "tag": "Electric",
+      "tagStyle": "",
+      "category": "Electric",
+      "specs": ["4-door", "751 hp", "2.6s 0–100", "Electric"],
+      "price": 1650,
+      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_3A4ijn2FZlbfNVr9ysbk2spXrNi/hf_20260519_144549_e0fff770-0b2b-4b19-b5d3-3b1f03469072.png",
+      "alt": "Mercedes EQS electric saloon, side profile"
+    },
+    {
+      "id": "continental-gt",
+      "name": "Continental GT",
+      "sub": "Bentley Coupe · 2025",
+      "year": 2025,
+      "tag": "Limited",
+      "tagStyle": "",
+      "category": "Grand Tourer",
+      "specs": ["2-door", "650 hp", "3.6s 0–100", "Hybrid"],
+      "price": 1920,
+      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_3A4ijn2FZlbfNVr9ysbk2spXrNi/hf_20260519_144557_fc1d6f8f-3112-4981-adbc-9c3a8d7bd47d.png",
+      "alt": "Bentley Continental GT in midnight blue, side profile"
+    },
+    {
+      "id": "phantom-viii",
+      "name": "Phantom VIII",
+      "sub": "Rolls-Royce · 2025",
+      "year": 2025,
+      "tag": "Chauffeured",
+      "tagStyle": "",
+      "category": "Chauffeured",
+      "specs": ["4-door", "563 hp", "5.3s 0–100", "Chauffeur"],
+      "price": 3200,
+      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_3A4ijn2FZlbfNVr9ysbk2spXrNi/hf_20260519_144604_b8bddc40-2adb-47ea-9a5f-3e4cd924d3bf.png",
+      "alt": "Rolls-Royce Phantom VIII in obsidian black, side profile"
+    },
+    {
+      "id": "f8-spider",
+      "name": "F8 Spider",
+      "sub": "Ferrari Convertible · 2025",
+      "year": 2025,
+      "tag": "Open-air",
+      "tagStyle": "",
+      "category": "Convertible",
+      "specs": ["2-door", "710 hp", "2.9s 0–100", "Petrol"],
+      "price": 2450,
+      "image": "https://d8j0ntlcm91z4.cloudfront.net/user_3A4ijn2FZlbfNVr9ysbk2spXrNi/hf_20260519_144611_f8411d67-67f8-4f1d-8601-6b4da0871a56.png",
+      "alt": "Ferrari F8 Spider in Rosso Corsa, side profile"
+    }
+  ],
+  "filterCategories": ["All", "Grand Tourer", "SUV", "Convertible", "Electric", "Performance", "Chauffeured"],
+  "stats": {
+    "retention": "98%",
+    "concierge": "24h",
+    "deliveries": "3.2k"
+  },
+  "regions": ["Kampala", "Entebbe", "Jinja"]
+}
