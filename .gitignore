@@ -17,3 +17,6 @@ node_modules/
 # Logs
 *.log
 npm-debug.log*
+
+# Claude Code per-user state
+.claude/settings.local.json
