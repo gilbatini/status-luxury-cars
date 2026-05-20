@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
             ${car.specs.map(s => `<span class="spec">${s}</span>`).join('')}
           </div>
           <div class="bottom">
-            <div class="price">$${car.price.toLocaleString()}<span>/ day</span></div>
+            <div class="price">UGX ${car.priceUgxPerDay.toLocaleString()}<span> /day</span></div>
             <button class="reserve" aria-label="Reserve ${car.name}">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4z"/></svg>
             </button>
