@@ -76,7 +76,9 @@
   .filters             { padding: 8px; gap: 4px; border-radius: 16px; }
   .filter-chip         { padding: 8px 12px; font-size: 12.5px; }
 
-  .fleet               { grid-template-columns: 1fr; gap: 14px; margin-bottom: 56px; }
+  .fleet               { grid-template-columns: 1fr; gap: 14px; margin-bottom: 24px; }
+  .fleet-more-wrap     { margin-top: 0; margin-bottom: 48px; }
+  .fleet-more          { width: 100%; border-radius: var(--radius-md); }
   .car-card            { padding: 18px; border-radius: 24px; }
   .car-card h3         { font-size: 20px; }
   .car-card .price     { font-size: 20px; }

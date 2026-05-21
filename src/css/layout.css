@@ -294,6 +294,25 @@
 .car-card .reserve:hover { background: var(--accent-deep); transform: rotate(-8deg); }
 .car-card .reserve svg   { width: 16px; height: 16px; stroke: var(--white); stroke-width: 2; }
 
+/* ----- Fleet load-more ----- */
+.fleet-more-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: -28px;
+  margin-bottom: 56px;
+}
+.fleet-more {
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: var(--shadow-white);
+  padding: 14px 28px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  transition: transform .25s var(--ease-out), background .25s ease;
+}
+.fleet-more:hover { background: var(--white-soft); transform: translateY(-1px); }
+
 /* ----- Experience / Stats ----- */
 .experience {
   display: grid;

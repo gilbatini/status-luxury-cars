@@ -1,7 +1,12 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const filtersEl = document.querySelector('[data-filters]');
-  const fleetEl   = document.querySelector('[data-fleet]');
+  const filtersEl  = document.querySelector('[data-filters]');
+  const fleetEl    = document.querySelector('[data-fleet]');
+  const moreWrap   = document.querySelector('[data-fleet-more-wrap]');
+  const moreBtn    = document.querySelector('[data-fleet-more]');
   if (!filtersEl || !fleetEl) return;
+
+  const MOBILE_BATCH = 6;
+  const isMobile = () => window.matchMedia('(max-width: 720px)').matches;
 
   fetch('./src/data/cars.json')
     .then(r => r.json())
@@ -9,6 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function init(data) {
     let active = 'All';
+    let visibleCount = MOBILE_BATCH;
 
     function renderFilters() {
       filtersEl.innerHTML = data.filterCategories
@@ -23,7 +29,11 @@ document.addEventListener('DOMContentLoaded', () => {
         ? data.fleet
         : data.fleet.filter(c => c.category === active);
 
-      fleetEl.innerHTML = cars.map(car => `
+      const mobile = isMobile();
+      const shown  = mobile ? cars.slice(0, visibleCount) : cars;
+      const remaining = cars.length - shown.length;
+
+      fleetEl.innerHTML = shown.map(car => `
         <article class="car-card" data-category="${car.category}">
           ${car.tag ? `<div class="tag${car.tagStyle === 'hot' ? ' hot' : ''}">${car.tag}</div>` : ''}
           <div class="visual">
@@ -42,13 +52,26 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
         </article>
       `).join('');
+
+      if (mobile && remaining > 0) {
+        moreBtn.textContent = `Show ${remaining} more car${remaining === 1 ? '' : 's'}`;
+        moreWrap.hidden = false;
+      } else {
+        moreWrap.hidden = true;
+      }
     }
 
     filtersEl.addEventListener('click', e => {
       const chip = e.target.closest('.filter-chip');
       if (!chip) return;
       active = chip.dataset.cat;
+      visibleCount = MOBILE_BATCH;
       renderFilters();
+      renderFleet();
+    });
+
+    moreBtn?.addEventListener('click', () => {
+      visibleCount += MOBILE_BATCH;
       renderFleet();
     });
 
